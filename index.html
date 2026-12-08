@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ақылды есік</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="container">
+
+    <header class="header">
+      <div class="logo">🔐</div>
+      <h1>АҚЫЛДЫ ЕСІК</h1>
+      <p>Дауыс арқылы басқарылатын қауіпсіздік жүйесі</p>
+    </header>
+
+    <section class="status-grid">
+
+      <div class="status-card">
+        <span>Arduino байланысы</span>
+        <strong id="connectionStatus">Қосылмаған</strong>
+      </div>
+
+      <div class="status-card">
+        <span>Есіктің жағдайы</span>
+        <strong id="doorStatus">Белгісіз</strong>
+      </div>
+
+    </section>
+
+    <section class="panel">
+
+      <h2>USB арқылы қосылу</h2>
+
+      <div class="connect-row">
+        <select id="portSelect">
+          <option value="">COM портты таңдаңыз</option>
+        </select>
+
+        <button id="refreshPorts" class="secondary">
+          Жаңарту
+        </button>
+
+        <button id="connectButton">
+          Қосылу
+        </button>
+      </div>
+
+    </section>
+
+    <section class="panel">
+
+      <h2>Құпия сөз</h2>
+
+      <input
+        id="passwordInput"
+        type="password"
+        placeholder="Құпия сөзді енгізіңіз"
+        autocomplete="off"
+      >
+
+      <div class="button-row">
+        <button id="openButton" class="success">
+          🔓 Есікті ашу
+        </button>
+
+        <button id="closeButton" class="danger">
+          🔒 Есікті жабу
+        </button>
+      </div>
+
+    </section>
+
+    <section class="panel voice-panel">
+
+      <h2>Дауыс арқылы басқару</h2>
+
+      <button id="micButton" class="mic-button">
+        🎤 Микрофонды қосу
+      </button>
+
+      <p class="hint">
+        «Бір екі үш төрт, есікті аш» деп айтыңыз.
+      </p>
+
+      <div class="recognized">
+        <span>Танылған сөз:</span>
+        <strong id="recognizedText">Әзірге сөз айтылған жоқ</strong>
+      </div>
+
+    </section>
+
+    <section class="panel log-panel">
+
+      <h2>Жүйе хабарламалары</h2>
+
+      <div id="systemMessage">
+        Жүйе жұмыс істеуге дайын.
+      </div>
+
+      <div id="eventLog" class="event-log"></div>
+
+    </section>
+
+    <footer>
+      SMART DOOR PROJECT · ARDUINO UNO
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
