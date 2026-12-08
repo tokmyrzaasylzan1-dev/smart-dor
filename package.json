@@ -1,0 +1,15 @@
+
+{
+  "name": "smart-door",
+  "version": "1.0.0",
+  "description": "Kazakh voice controlled Arduino smart door",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "serialport": "^12.0.0",
+    "@serialport/parser-readline": "^12.0.0"
+  }
+}
